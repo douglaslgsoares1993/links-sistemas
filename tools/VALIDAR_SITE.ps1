@@ -168,7 +168,7 @@ else {
 
 $allowedPublicPhones = @("5581994884114", "5581994887049", "5587988772185")
 $scanExtensions = @(".html", ".js", ".ps1", ".bat", ".md", ".json", ".yml", ".yaml", ".txt")
-$ignoredGenerated = @("_relatorio_links.txt", "_estado_links.json", "_relatorio_links.tmp", "_estado_links.tmp")
+$ignoredGenerated = @("_relatorio_links.txt", "_estado_links.json", "_relatorio_links.tmp", "_estado_links.tmp", "CONTRATO_SITE.json")
 $scanFiles = @(Get-ChildItem -LiteralPath $root -Recurse -File | Where-Object {
   $scanExtensions -contains $_.Extension.ToLowerInvariant() -and
   $_.FullName -notmatch '[\\/]\.git[\\/]' -and

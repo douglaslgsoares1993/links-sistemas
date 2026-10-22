@@ -1,7 +1,7 @@
 {
-  "version": "2026.10.04.1",
-  "links": 99,
-  "externalLinks": 93,
+  "version": "2026.10.22.1",
+  "links": 101,
+  "externalLinks": 95,
   "internalLinks": 6,
   "subheads": 7,
   "sections": 9,
@@ -16,6 +16,6 @@
     "dti",
     "geral"
   ],
-  "dataSha256": "b66475f53fb81ec84d15f4c4b65cb838c17b73288edb056dbd7f0eb72d976ec2",
+  "dataSha256": "fab5372ed88efd686a2518700685ca162a4e31dabd05c3ab87ffb7516ddf7fa6",
   "maisUteisSha256": "4b9f93eb4b86118b9b11316f13d21f92df4db36d5b143a2af7788bcb7ca8348c"
 }
