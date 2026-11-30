@@ -4,8 +4,8 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#000000" />
-<meta name="description" content="Cadeia de custódia e hash de arquivos — gerador de hash no próprio navegador (o arquivo não sai do seu computador), comandos e guia." />
-<title>Cadeia de Custódia & Hash — Sistemas PCPE</title>
+<meta name="description" content="Cadeia de custódia e hash de arquivos: gerador de hash no próprio navegador (o arquivo não sai do seu computador), comandos e guia." />
+<title>Cadeia de Custódia & Hash | Sistemas PCPE</title>
 <link rel="icon" href="icon/bandeiraPernambuco.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -20,7 +20,7 @@
   .chrome-brand img{height:60px;width:auto;filter:drop-shadow(0 1px 2px rgba(0,0,0,.5))}
   .chrome-brand .name{display:flex;flex-direction:column;gap:2px;color:#fff}
   .chrome-brand .name .l1{font-weight:800;font-size:1.2rem}
-  .chrome-brand .name .l2{font-weight:400;font-size:.68rem;letter-spacing:.4em;color:#cfcfcf}
+  .chrome-brand .name .l2{font-weight:400;font-size:.75rem;letter-spacing:.4em;color:#cfcfcf}
   .back{color:var(--gold-light);text-decoration:none;font-weight:600;font-size:.85rem;border:1px solid var(--line);padding:8px 14px;border-radius:999px}
   .back:hover{background:var(--gold);color:#000;border-color:var(--gold)}
   .chrome-stripe{height:8px;background:var(--gold)}
@@ -46,7 +46,7 @@
   .result{margin-top:8px;display:none}
   .result.show{display:block}
   .hashrow{background:var(--black-soft);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px}
-  .hashrow .algo{font-size:.72rem;font-weight:800;letter-spacing:.08em;color:var(--gold-light);text-transform:uppercase}
+  .hashrow .algo{font-size:.75rem;font-weight:800;letter-spacing:.08em;color:var(--gold-light);text-transform:uppercase}
   .hashrow .val{font-family:ui-monospace,Consolas,monospace;font-size:.82rem;word-break:break-all;color:var(--txt);margin:4px 0}
   .hashrow button{font-size:.75rem;background:var(--gold);color:#000;border:0;border-radius:6px;padding:5px 12px;font-weight:700;cursor:pointer}
   .hashrow button:hover{background:var(--gold-light)}
@@ -85,12 +85,12 @@
 
   <main>
     <h1><span class="sub">Prova digital</span>Cadeia de Custódia &amp; Hash</h1>
-    <p class="lead">Gere o hash de um arquivo, verifique se ele foi alterado e documente a cadeia de custódia — tudo num só lugar. Base legal: arts. 158-A a 158-F do CPP.</p>
+    <p class="lead">Gere o hash de um arquivo, verifique se ele foi alterado e documente a cadeia de custódia, tudo num só lugar. Base legal: arts. 158-A a 158-F do CPP.</p>
 
     <section id="gerador">
       <h2><span class="bar"></span>Gerador de Hash (roda no seu navegador)</h2>
       <div class="tool">
-        <div class="privacy">🔒 O arquivo NÃO é enviado a lugar nenhum — o cálculo acontece 100% no seu computador.</div>
+        <div class="privacy">🔒 O arquivo NÃO é enviado a lugar nenhum: o cálculo acontece 100% no seu computador.</div>
         <div class="drop" id="drop">
           <strong>Clique ou arraste um arquivo aqui</strong>
           <div class="hint">Ex.: extração de celular, vídeo de CFTV, imagem forense, documento.</div>
@@ -115,23 +115,23 @@
 
     <section id="comandos">
       <h2><span class="bar"></span>Gerar hash pelo Windows (sem instalar nada)</h2>
-      <p class="lead"><strong>PowerShell</strong> (recomendado) — SHA-256:</p>
+      <p class="lead"><strong>PowerShell</strong> (recomendado), SHA-256:</p>
       <pre>Get-FileHash "C:\caminho\arquivo.ext" -Algorithm SHA256</pre>
-      <p class="lead"><strong>Prompt (cmd)</strong> com certutil — SHA-256 (ou MD5/SHA1):</p>
+      <p class="lead"><strong>Prompt (cmd)</strong> com certutil, SHA-256 (ou MD5/SHA1):</p>
       <pre>certutil -hashfile "C:\caminho\arquivo.ext" SHA256</pre>
-      <p class="lead">Hash de uma pasta inteira (PowerShell) — gera lista:</p>
+      <p class="lead">Hash de uma pasta inteira (PowerShell), gera lista:</p>
       <pre>Get-ChildItem "C:\pasta" -Recurse -File | Get-FileHash -Algorithm SHA256 |
   Export-Csv "C:\pasta\hashes.csv" -NoTypeInformation -Encoding UTF8</pre>
     </section>
 
     <section id="cadeia">
-      <h2><span class="bar"></span>Cadeia de custódia — passo a passo</h2>
+      <h2><span class="bar"></span>Cadeia de custódia: passo a passo</h2>
       <ol class="steps">
         <li><strong>Reconhecimento / coleta:</strong> identifique o vestígio e registre onde, quando e por quem foi coletado.</li>
         <li><strong>Hash na origem:</strong> gere o hash (SHA-256) <em>logo após</em> a extração/cópia e registre no laudo/termo. É a "impressão digital" do arquivo.</li>
         <li><strong>Acondicionamento e transporte:</strong> mídia lacrada/identificada; nº do lacre no termo.</li>
         <li><strong>Armazenamento:</strong> guarde a cópia de trabalho e preserve o original. Trabalhe sempre na cópia.</li>
-        <li><strong>Verificação:</strong> antes de usar/entregar, gere o hash de novo e compare com o da origem — se bater, o arquivo está íntegro.</li>
+        <li><strong>Verificação:</strong> antes de usar/entregar, gere o hash de novo e compare com o da origem. Se bater, o arquivo está íntegro.</li>
         <li><strong>Documentação contínua:</strong> todo acesso/transferência entra no rastro (quem, quando, por quê).</li>
       </ol>
       <div class="cards">
@@ -145,7 +145,7 @@
 
   <footer>
     <div class="stripe"></div>
-    Sistemas PCPE — cadeia de custódia &amp; hash. Orientação geral; siga as normas técnicas e o procedimento da sua unidade.
+    Sistemas PCPE: cadeia de custódia &amp; hash. Orientação geral; siga as normas técnicas e o procedimento da sua unidade.
   </footer>
 
   <script>
@@ -194,7 +194,7 @@
         setTimeout(()=>progress.classList.remove("show"),400);
       } catch(err){
         progress.classList.remove("show");
-        result.innerHTML = `<div class="hashrow" style="color:var(--danger)">Erro ao ler o arquivo: ${err.message}. Arquivos muito grandes podem exceder a memória do navegador — nesse caso use o PowerShell.</div>`;
+        result.innerHTML = `<div class="hashrow" style="color:var(--danger)">Erro ao ler o arquivo: ${err.message}. Arquivos muito grandes podem exceder a memória do navegador; nesse caso use o PowerShell.</div>`;
         result.classList.add("show");
       }
     }
@@ -203,8 +203,8 @@
       const exp = expected.value.trim().toLowerCase().replace(/\s/g,"");
       if (!exp || !Object.keys(lastHashes).length){ verifymsg.textContent=""; verifymsg.className="msg"; return; }
       const match = Object.values(lastHashes).some(h => h === exp);
-      if (match){ verifymsg.textContent = "✔ CONFERE — o arquivo está íntegro (hash idêntico)."; verifymsg.className = "msg match"; }
-      else { verifymsg.textContent = "✖ NÃO CONFERE — o hash informado não bate com nenhum calculado."; verifymsg.className = "msg nomatch"; }
+      if (match){ verifymsg.textContent = "✔ CONFERE: o arquivo está íntegro (hash idêntico)."; verifymsg.className = "msg match"; }
+      else { verifymsg.textContent = "✖ NÃO CONFERE: o hash informado não bate com nenhum calculado."; verifymsg.className = "msg nomatch"; }
     }
     expected.addEventListener("input", checkVerify);
   </script>

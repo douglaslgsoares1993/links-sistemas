@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#000000" />
 <meta name="referrer" content="no-referrer" />
-<meta name="description" content="Gerador de senha forte que roda inteiramente no seu navegador — a senha não é enviada, salva nem registrada em lugar nenhum." />
-<title>Gerador de Senha — Sistemas PCPE</title>
+<meta name="description" content="Gerador de senha forte que roda inteiramente no seu navegador: a senha não é enviada, salva nem registrada em lugar nenhum." />
+<title>Gerador de Senha | Sistemas PCPE</title>
 <link rel="icon" href="icon/bandeiraPernambuco.png" />
 <style>
   :root{--black:#000;--black-soft:#0d0d0d;--panel:#141414;--panel-h:#1e1e1e;--gold:#c9a14a;--gold-light:#e0bf6d;--txt:#f2f2f2;--muted:#9a9a9a;--line:#2a2a2a;--danger:#b3261e;--ok:#3fae66;--warn:#d59b3a}
@@ -18,7 +18,7 @@
   .chrome-brand img{height:60px;width:auto;filter:drop-shadow(0 1px 2px rgba(0,0,0,.5))}
   .chrome-brand .name{display:flex;flex-direction:column;gap:2px;color:#fff}
   .chrome-brand .name .l1{font-weight:800;font-size:1.2rem}
-  .chrome-brand .name .l2{font-weight:400;font-size:.68rem;letter-spacing:.4em;color:#cfcfcf}
+  .chrome-brand .name .l2{font-weight:400;font-size:.75rem;letter-spacing:.4em;color:#cfcfcf}
   .back{color:var(--gold-light);text-decoration:none;font-weight:600;font-size:.85rem;border:1px solid var(--line);padding:8px 14px;border-radius:999px;white-space:nowrap}
   .back:hover{background:var(--gold);color:#000;border-color:var(--gold)}
   .chrome-stripe{height:8px;background:var(--gold)}
@@ -51,7 +51,7 @@
   .linha-gerar button.primary{flex:1 1 200px}
 
   fieldset{border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-top:18px}
-  legend{font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-light);padding:0 6px}
+  legend{font-size:.75rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-light);padding:0 6px}
   .tam{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
   .tam input[type=range]{flex:1 1 200px;min-width:140px;accent-color:var(--gold)}
   .tam input[type=number]{width:80px;padding:7px 9px;border-radius:8px;border:1px solid var(--line);background:var(--black-soft);color:var(--txt);font-family:inherit;font-size:.95rem;text-align:center}
@@ -165,7 +165,7 @@
           <div class="barra"><i id="forca-barra"></i></div>
           <div class="txt">
             <span class="nivel" id="forca-nivel">Nenhuma senha gerada</span>
-            <span class="bits" id="forca-bits">—</span>
+            <span class="bits" id="forca-bits">-</span>
           </div>
         </div>
       </div>
@@ -184,7 +184,7 @@
 
   <footer>
     <div class="stripe"></div>
-    Sistemas PCPE — gerador de senha local. A senha nunca sai do seu navegador.
+    Sistemas PCPE: gerador de senha local. A senha nunca sai do seu navegador.
   </footer>
 
   <script>
@@ -294,7 +294,7 @@
         forcaBarra.style.width = "0";
         forcaNivel.textContent = "Nenhuma senha gerada";
         forcaNivel.style.color = "var(--muted)";
-        forcaBits.textContent = "—";
+        forcaBits.textContent = "-";
         return "";
       }
       var bits = Math.floor(comprimento * (Math.log(tamanhoAlfabeto) / Math.log(2)));

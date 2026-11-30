@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#000000" />
 <meta name="referrer" content="no-referrer" />
-<meta name="description" content="Relatório de serviços executados em unidade policial — preenchimento, pré-visualização e impressão/PDF, tudo no próprio navegador." />
-<title>Relatório de Serviços — Sistemas PCPE</title>
+<meta name="description" content="Relatório de serviços executados em unidade policial: preenchimento, pré-visualização e impressão/PDF, tudo no próprio navegador." />
+<title>Relatório de Serviços | Sistemas PCPE</title>
 <link rel="icon" href="icon/bandeiraPernambuco.png" />
 <style>
   :root{--black:#000;--black-soft:#0d0d0d;--panel:#141414;--panel-h:#1e1e1e;--gold:#c9a14a;--gold-light:#e0bf6d;--txt:#f2f2f2;--muted:#9a9a9a;--line:#2a2a2a;--danger:#b3261e;--ok:#3fae66}
@@ -17,7 +17,7 @@
   .chrome-brand img{height:60px;width:auto;filter:drop-shadow(0 1px 2px rgba(0,0,0,.5))}
   .chrome-brand .name{display:flex;flex-direction:column;gap:2px;color:#fff}
   .chrome-brand .name .l1{font-weight:800;font-size:1.2rem}
-  .chrome-brand .name .l2{font-weight:400;font-size:.68rem;letter-spacing:.4em;color:#cfcfcf}
+  .chrome-brand .name .l2{font-weight:400;font-size:.75rem;letter-spacing:.4em;color:#cfcfcf}
   .back{color:var(--gold-light);text-decoration:none;font-weight:600;font-size:.85rem;border:1px solid var(--line);padding:8px 14px;border-radius:999px;white-space:nowrap}
   .back:hover{background:var(--gold);color:#000;border-color:var(--gold)}
   .chrome-stripe{height:8px;background:var(--gold)}
@@ -32,13 +32,13 @@
   form{background:var(--panel);border:1px solid rgba(201,161,74,.4);border-radius:14px;padding:20px}
   .privacy{display:flex;align-items:flex-start;gap:8px;color:var(--ok);font-size:.85rem;font-weight:600;margin-bottom:16px}
   fieldset{border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:16px}
-  legend{font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-light);padding:0 6px}
+  legend{font-size:.75rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-light);padding:0 6px}
   .campos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
   .campo{display:flex;flex-direction:column;gap:5px;min-width:0}
   .campo.largo{grid-column:1/-1}
   .campo label{font-size:.82rem;font-weight:600}
   .campo label .obrig{color:var(--gold);margin-left:2px}
-  .campo .ajuda{font-size:.74rem;color:var(--muted)}
+  .campo .ajuda{font-size:.75rem;color:var(--muted)}
   input,textarea{
     font-family:inherit;font-size:.92rem;color:var(--txt);background:var(--black-soft);
     border:1px solid var(--line);border-radius:8px;padding:10px 12px;width:100%;min-width:0;
@@ -51,7 +51,7 @@
 
   .tecnico{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px;background:var(--black-soft)}
   .tecnico .cabeca{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
-  .tecnico .cabeca span{font-size:.74rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-light)}
+  .tecnico .cabeca span{font-size:.75rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-light)}
 
   button{font-family:inherit;cursor:pointer;border-radius:8px;border:1px solid var(--line);background:var(--panel-h);color:var(--txt);font-weight:600;font-size:.85rem;padding:9px 15px;transition:.15s}
   button:hover:not(:disabled){border-color:var(--gold);color:var(--gold-light)}
@@ -133,7 +133,7 @@
       <p class="lead">Registre o serviço executado na unidade, gere a pré-visualização e imprima ou salve em PDF. Nada é enviado nem guardado.</p>
 
       <form id="formulario" novalidate>
-        <p class="privacy">🔒 Os dados ficam só nesta aba. Não vão para servidor nenhum e não são salvos no navegador — se recarregar a página, o formulário volta vazio.</p>
+        <p class="privacy">🔒 Os dados ficam só nesta aba. Não vão para servidor nenhum e não são salvos no navegador. Se recarregar a página, o formulário volta vazio.</p>
 
         <fieldset>
           <legend>Atendimento</legend>
@@ -146,7 +146,7 @@
             <div class="campo">
               <label for="f-unidade">Unidade policial<span class="obrig" aria-hidden="true">*</span></label>
               <input type="text" id="f-unidade" name="unidade" required autocomplete="off"
-                     list="lista-unidades" placeholder="Ex.: 15ª DESEC — Belo Jardim"
+                     list="lista-unidades" placeholder="Ex.: 15ª DESEC - Belo Jardim"
                      aria-describedby="a-unidade e-unidade" />
               <datalist id="lista-unidades"></datalist>
               <p class="ajuda" id="a-unidade">Texto livre. As sugestões vêm da relação oficial de unidades da PCPE, quando disponível.</p>
@@ -244,7 +244,7 @@
 
   <footer>
     <div class="stripe"></div>
-    Sistemas PCPE — relatório de serviços. Preenchimento local; os dados não saem do navegador.
+    Sistemas PCPE: relatório de serviços. Preenchimento local; os dados não saem do navegador.
   </footer>
 
   <script src="dados/unidades-pcpe.js"></script>
@@ -269,7 +269,7 @@
       var fragmento = document.createDocumentFragment();
       base.forEach(function (u) {
         var opcao = document.createElement("option");
-        opcao.value = u.sigla ? u.sigla + " — " + u.nome : u.nome;
+        opcao.value = u.sigla ? u.sigla + " - " + u.nome : u.nome;
         fragmento.appendChild(opcao);
       });
       lista.appendChild(fragmento);
