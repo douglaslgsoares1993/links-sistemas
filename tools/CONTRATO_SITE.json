@@ -1,5 +1,5 @@
 {
-  "version": "2026.10.22.1",
+  "version": "2026.12.13.1",
   "links": 101,
   "externalLinks": 95,
   "internalLinks": 6,
@@ -16,6 +16,6 @@
     "dti",
     "geral"
   ],
-  "dataSha256": "fab5372ed88efd686a2518700685ca162a4e31dabd05c3ab87ffb7516ddf7fa6",
+  "dataSha256": "447a4b0ea582419ecc1048b2fe5dcf76b22a03c78a1f05f7bd206619e0d430ff",
   "maisUteisSha256": "4b9f93eb4b86118b9b11316f13d21f92df4db36d5b143a2af7788bcb7ca8348c"
 }
