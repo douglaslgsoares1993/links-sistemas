@@ -1,0 +1,42 @@
+name: Conferir links públicos
+
+on:
+  schedule:
+    - cron: '17 11 * * 1'
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency: conferir-links-semanais
+
+jobs:
+  conferir:
+    runs-on: windows-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Conferir os destinos sem publicar o relatório
+        shell: powershell
+        run: |
+          powershell.exe -NoProfile -ExecutionPolicy Bypass -File tools\CHECAR_LINKS.ps1 *> $null
+          if ($LASTEXITCODE -ne 0) { throw "Falha na conferência dos links." }
+      - uses: actions/cache@v4
+        with:
+          path: .historico-links.json
+          key: links-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: links-v1-
+      - name: Avisar somente sobre novas falhas 404 ou 410
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const fs = require('node:fs')
+            const avisar = require('./tools/avisar-links.js')
+            const arquivo = '.historico-links.json'
+            const ler = nome => JSON.parse(fs.readFileSync(nome, 'utf8'))
+            const anterior = fs.existsSync(arquivo) ? ler(arquivo) : null
+            const atual = await avisar(github, context.repo, ler('tools/_estado_links.json'),
+              fs.readFileSync('index.html', 'utf8'), anterior)
+            fs.writeFileSync(arquivo, JSON.stringify(atual))
